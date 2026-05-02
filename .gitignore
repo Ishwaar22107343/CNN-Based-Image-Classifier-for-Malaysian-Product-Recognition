@@ -1,0 +1,16 @@
+# Environments
+venv/
+
+# Ignore the dataset folder (replace with your actual folder name)
+train/
+validation/
+test/
+
+# Ignore Jupyter and Python local files
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Ignore Kaggle credentials or system files
+.kaggle/
+.DS_Store
